@@ -1,0 +1,223 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GraphPadPrismFile xmlns="http://graphpad.com/prism/Prism.htm" PrismXMLVersion="5.00">
+<Created>
+<OriginalVersion CreatedByProgram="GraphPad Prism" CreatedByVersion="9.1.0.221" Login="LENOVO" DateTime="2023-02-16T23:20:50+08:00"/>
+</Created>
+<InfoSequence>
+<Ref ID="Info0" Selected="1"/>
+</InfoSequence>
+<Info ID="Info0">
+<Title>项目 信息 1</Title>
+<Notes/>
+<Constant><Name>实验日期</Name><Value>2023-02-16</Value></Constant>
+<Constant><Name>Experiment ID</Name><Value/></Constant>
+<Constant><Name>Notebook ID</Name><Value/></Constant>
+<Constant><Name>Project</Name><Value/></Constant>
+<Constant><Name>Experimenter</Name><Value/></Constant>
+<Constant><Name>Protocol</Name><Value/></Constant>
+</Info>
+
+<TableSequence Selected="1">
+<Ref ID="Table0" Selected="1"/>
+<Ref ID="Table1"/>
+</TableSequence>
+<Table ID="Table0" XFormat="none" TableType="OneWay" EVFormat="AsteriskAfterNumber">
+<Title>数据 1</Title>
+<YColumn Width="123" Decimals="2" Subcolumns="1">
+<Title>Sphingomonas</Title>
+<Subcolumn>
+<d>4.82</d>
+</Subcolumn>
+</YColumn>
+<YColumn Width="116" Decimals="2" Subcolumns="1">
+<Title>Candidatus_Solibacter</Title>
+<Subcolumn>
+<d>9.25</d>
+</Subcolumn>
+</YColumn>
+<YColumn Width="114" Decimals="2" Subcolumns="1">
+<Title>Bradyrhizobium</Title>
+<Subcolumn>
+<d>11.46</d>
+</Subcolumn>
+</YColumn>
+<YColumn Width="114" Decimals="2" Subcolumns="1">
+<Title>Gemmatimonas</Title>
+<Subcolumn>
+<d>13.23</d>
+</Subcolumn>
+</YColumn>
+<YColumn Width="114" Decimals="2" Subcolumns="1">
+<Title>Rhodanobacter</Title>
+<Subcolumn>
+<d>15.41</d>
+</Subcolumn>
+</YColumn>
+<YColumn Width="114" Decimals="2" Subcolumns="1">
+<Title>Bryobacter</Title>
+<Subcolumn>
+<d>4.37</d>
+</Subcolumn>
+</YColumn>
+<YColumn Width="114" Decimals="2" Subcolumns="1">
+<Title>Chaetomium</Title>
+<Subcolumn>
+<d>9.69</d>
+</Subcolumn>
+</YColumn>
+<YColumn Width="114" Decimals="2" Subcolumns="1">
+<Title>Mrakia</Title>
+<Subcolumn>
+<d>13.92</d>
+</Subcolumn>
+</YColumn>
+<YColumn Width="114" Decimals="2" Subcolumns="1">
+<Title>Heterocephalacria</Title>
+<Subcolumn>
+<d>3.15</d>
+</Subcolumn>
+</YColumn>
+<YColumn Width="114" Decimals="2" Subcolumns="1">
+<Title>Scedosporium</Title>
+<Subcolumn>
+<d>4.15</d>
+</Subcolumn>
+</YColumn>
+<YColumn Width="114" Decimals="2" Subcolumns="1">
+<Title>Fusarium</Title>
+<Subcolumn>
+<d>10.55</d>
+</Subcolumn>
+</YColumn>
+</Table>
+<Table ID="Table1" XFormat="none" TableType="OneWay" EVFormat="AsteriskAfterNumber">
+<Title>数据 2</Title>
+<YColumn Width="114" Decimals="2" Subcolumns="1">
+<Title>Bacteria</Title>
+<Subcolumn>
+<d>58.54</d>
+</Subcolumn>
+</YColumn>
+<YColumn Width="114" Decimals="2" Subcolumns="1">
+<Title><TextAlign align="Center">Fungus</TextAlign></Title>
+<Subcolumn>
+<d>41.46</d>
+</Subcolumn>
+</YColumn>
+</Table>
+
+<!--分析、 图形和布局为压缩的二进制文件。不要编辑此文件的一部分。-->
+
+<Template xmlns:dt="urn:schemas-microsoft-com:datatypes" dt:dt="bin.base64">eNrsXQl8E0Xbn91sNrubpCltwSKHoZSbclkRpdjlvo+WigiCDW2wxbYpbbnxIxxFUBHqi3L7
+AwUt+qHlExV4EQuCL2Br5bMqcsMrH6jciODL0W/2ym7upGkowXn6m07m2GfneP6z88zOPjOs
+Z58+fZO7x2NWHQBgCbYEw+H/dDASXwcyYIxRBexoHgxj4m91LAA4DsB0Pqdv1BMMcRmPW1Na
+AEBwv6Azc9yh+0O8VRUkTPSBmEfpYw6+t7shQoQIESJEiBAhQoQIESJEiIJHGGoCRIgQIUKE
+CBEiRIgQIUKECBEiRIgQIUKEKGAqVgGgAj3gr/ORADwE/WQYM4jwhwe35e4ywIBaWL0nwGof
+L1xdS5Umrdy2wEig4SsuUPe8TFOWh2vioItQhJcIbypUOBYj8hEiRpjz0k05Jrd8OkIX5ZEP
+zrvh07LHWTwUiOMT7ZJPhMhHxfN5JjPnhXTo8t3waQtdrEs+uMhHkIWUzGxzvnGIeYox2ZJt
+ynHJJ9xjebjtmvPBN9+WnfHUNxfFDZzuy0NCZwWDhxuH9bUUZGSm+ctHamcNXx7WS4Fauu0v
+qTwUH8HCAj3d3+i2SByfOh7LQ/Pl2X7Yc/u4L09HkQ8j1MsLI+98tDXU7zqf+t17O+trqDxh
+NVQeQw3xCa8hPnVqqH0iAuZDsi/xowa3/fu/bL+WikgRNmkLIcwuhNuFVHYhQgy9CqRn05ug
+UiPzq35p7QltCEeECBEiRIjuPXEP5lW2Z/zXYDIuzAQQIbq3hLOUVfh8kOZ1xQN3dh4zdoTq
+VVvMeZWEmGO0fXv4dyeuHdqKGzkJqxEqkh3EzzAZUR1kxOl9nOhmQFcAXR5y96VrK/ZZnove
+pkTllBuzjes0ToP5TIc9vY5xmEINlOK4pYfXwUggf9crkVQKXHR3YTqj4ORIktpoUFyD81Ko
+XDyT6snlZGdxSw3RDiVm8wQp5e4npGIKx6W2sUuV7iOltrBLVYlOSm1ol0qITkptbJeqFp2U
+KiFOSCVF5zpVIzrXqZToXKfSonOdyojOMdVgTXDRG9xvs6J3KcXVjqMozS/8DM/NyMx5wZJt
+yTHlQ02etCVf4/V6XNTvJR1/MRgmVrVKJEk4whXd5kiMl4FtidilBlaoFhZQtepxqw2mnPTM
+dFPBpPznh1uyMseZ0grMeQHVr37A9cNt9cMDqh8HuR55pvRpeRmZ0y3jMidlB1SxiBrsOGlC
+qaq2PPY1Z2ebCjLvL3kkAuovbl00OcOSbsqx1IAc1qlBOVRLM7Jq1UvLy+G0mqhUWMCVArZK
+kQFXqmeGyVxgyQ4UWDVZKU1AleKuHpxnejHTFFCFmBqsEBVQhbgxq58ZSp0lzZybYcoypeUF
+WLe6NVg3OqC68U/lNHO6JT/XkheoDIbXYLWYgKrFNUqfSfmmgKukq5EqLRSH+BW2wZ0S1VJM
+qZZ2cqeW4gCppa7UUl7J8KaWItXvwVNL7/IQxUC+bXbrOs6VWorfN2qpVqFq5dkpYphi6FGm
+CmOj1mHii/k9NvbgZ1EBPsUCHxvlSa8uoCpp+OE+54VJ+bU85cBsgz2wG+wjfF+D1AE02Lsa
+7HWwcSNBBw5MJE4atAkGIV0NeoNOoClM1cLm1fGdh4N0qG6oRQ3xbfCKQpXhrikUJ4Rqx5cS
+bBILbKszcloxkPIL8YRCeNLh3TspWJSyUuFdcQLW7myUbX2Go3pgPg9pQpR+btCRVne43yrF
+YIQr8jCKPKTiN6bIAxS/1Yo8tOI3pfi9FmRgwt204vAmXX23ypmUpXSVriy5q3TcC3/GC3/S
+SzrmhT/wkq72wp/2kk55SS/ipVkL7O0bKgcf3MVgVNd2FSEOY1I7M4pVQ0n2aHHsfAgkuEXZ
+5UTBb87K4TWEUB5MLBfuwCF5a+PC3w+2Y+05xSvCT9JCDYReIGBpXJXhWXsOpeOcOKh4DiSs
+KQU2gF6KhQRPo4Yn4vJUj5OrPEpOxoA4bbLqHPp7Iz85Ivx4IhTzZcC95PKNL+MXXy73Jta+
+DpjP98L8upfvfLV+8dW6qAPu871wv+7lO1+dX3x1DnXAHgBZwh4AWcIeAFnCHwBZwh8AWcJD
+VpaaWee7nHk0WrRt34DIuYksLsw9tAr1mFvGSXe6RvZxxX21XiRMefcpfA1HAe69LsNrCBkw
+hpupCeFpMKxRhE/BsEoR7o9lwDvL4c0wzCjC9fEMOG+Rw7NhGFOEf8UzxNmhEE5SZcB5hBze
+BsO0ItyEyIBzIC5cCGI8VTIxxlZboWVeFv0FvN8DbAKtxDlLO3eTJEFl6dC9HSxyM7HbMLeT
+N069pTSj7FY1AFSLMm15Y1lnQcPdrqx47zZuZc9LMwDPzcD60gwaWzMAWzPgqBnmA+f9fPHs
+eW2jHqOfmZ0oT97dNUMU6zx0+m40zrkZgPdm8AIKXNkM7ni4agbCo0ZTQvgnDbLGFaRm8CIN
+oLrSoEbNMF/xPljWZ+O63lp0pnuJB1BI85n+bseG2gIFqC4oNDUqDYENkbUoDdTfvRmirdIk
+McJ2iyh5Cm9b4gNgSfem4GGndXZlehP52y+DnMNobcznW6mepDZrn4jcqV6h7q6tGyksEneH
+OS+DeWLxj4CVYqdI01ppmdDRXb5ny9vKCXYT8T0FFyXFR4Gpdm+TfFOZMA9iYmSFNqNBP/qE
+rpJONWTRKn0JnWBIoX/X7aNTDBjoUI026+BDjZfC8VGlB+CQwucW8peKvv9t1tK6xK7GynkE
+ecc9n36npkd91DeS1UFxJhTc7Z30xgwHvUFTqIRg4AUBAJT8hpJ2sYzYysZzNXgCE/bzyaW2
+2tVC2CTqaSmSy2ZbjZZfPbp7NqjdxKkVzUcr1oZpH/I7NDsvoWKDVUlOKqkkJ4Lj3oew3WGl
+Ob9U+C35/CuXUsmX74nb3pW0ZDvYmrKj7Vd1IOFp5VWGxEmqksmCkCDom0w/CInz1EkmNaiQ
+qPlhRIAEJv7ZQyLnjhdm1hiWe4fmHRKqoEMC8x8SKh+WcWoLEmvXrg9JSBRrKuh4KtVQprlG
+h1MJhi2aI3RLKhQhgfMvshwh8d5d93zOJ3HvuZpDSOA+QIIIOiRw/yFB+LAqWFuQsFqtIQkJ
+VnOXKtOkGtI1MXSxJsEwSMPQpZpQhAT3dlXlBIkwD2v6f7Z8bvHuSa0hJFQ+QEIddEio/IeE
+u7mW6j6ARGVlZUhCIpe8o7lNphqWkk2oQ2SCYSZJU5fJYEIiHjJqAt1Uhc/pEPFUYLoEwU9/
+HCFx3AMkpM0QOnidd0iQQYcE4T8kSDfZifsAEqmpqSEJiRI6Sp/ApBoq6S76aCbBsIM26jsw
+ofiUUNvswikh8fZt93xmQOX61PQ6EBKMB0gI0sNtigw2JBj/IaHx4fXzvYSEQj5CVpeYSq1l
+CKher6b2MCehLjGP+m/mZkjqEiQsAekEiR89qNf8gpOpKYQEqRxWq+ydBAkq6JAg/YcE5SY7
+eQ8gAURIiL/4PyUkQvUpcYjcRKVDXeI2eZBioS7xC7mNGhmSuoQGlkDjBInJHiZOP72b2435
+qQ2EhMYHSNBBh4TGf0jQHt+K1S4kzp07F5KQsDLr9TptqmE9s09/Dk6cXmNK9EAbipCgYAko
+J0h8e8s9n0d5oiEkKB8gwQQdEpT/kHA316LuA0iE6sQpmmmnXw91iQQmWW+FkIhlntQvD0ld
+gua/eXWERGcPusTKFRyFQ0jQPkBCG3RI0P5Dwt22RPo+gESovqoLp7oyq6lUQzz1PDMV6hIN
+qb7MkpDUJRheQXWExFN3vUCifjMICb0HSEgrTrqgQ0LvPyR0brLrawkSof+qjgINyWgDtwmG
+JRMMwiaYBIOwCcZYDUgYfRDoVKj6tYb8m2hlf7hBiB9erUVYx21AGLDfBtRarIewkUhpA0jI
+wbLB2jBD8ZuMVpGpBm6T0RTYttwmI87HgzbkDIHteByK1SqFn2oQ4lOD2L6qWmhfHPys2Ul8
+QH+hvqM5TcynV6jrUv8hcujZsN6dVGL7Gn1v304qn0S4hod0GecxdqbeldsQFBu9bNdFgfZ8
+DWdWCWPGApg2ka9nvJijjTVC5MIv3pRKV7bl11+WLF2y3Ngxjq+y9AoA480C0aCks/QlJgPW
+q7i9nDrxHXA6vPZF+L9NtXpV5uupV29rrkTMoU9FGqm6kWPpLyK7UHGRfegNkXKvEn71KhGC
+vfqbSujV47D1XfUq5qZXR6ZkFmSZHXtVx/fqyXZyr/5C1Fyvynw99eo8Io86rS7XFRNvUTvV
+G3WlxEfUe+oiWIQOmIjVVD/GQgykzoMFKYfXc34evOi0Wva5+GIYv1H034LxO9Wyz8WXwvgi
+0f8Ixr+nlv0inftenaeqbq/Gi1hl3WAV59+atIa3kHsVhsD//GfXlxUnP6v8vqTi/OzMZrMn
+6JPNWaaCzMlmY2Z2rimtwGgZb5yWac5Kj4PTLW5eIS0nhbnsfxVfRpKvCcOfBoSLsmCwYR7n
+r1WJrzA4ecH5VOFaIY9KPH5C75CzpiRLLrcnyYJSX3UZ1MVi4VhYBq6ABLC0agv4GSjGi5Z+
+jRctL/M8q6o4v67YsZLPxZfx467gXwHCUTqSz8Vvgf5S0efKkaDwl1ZJb7KcJes1prqSNUGU
+rDluJEvFjxcagCvGC05Gnu0oDhjNgbyr1FlgSL5o93LYiGatvA2UBdhsXshagx4gC5hAGryj
+Efo5q23LqXOAkfQ84/Xlq1PlOzM4n+f2GnGbK7j3BHyY88+dO8f/DqU8DyKh/kGECJE/dN4q
+fQNxAbAq+akaL699IUKEyEe6AMIJ+3Waqgfw6YzyoDwoj+955Gcrrni2opZCeVCe6qBIhVCE
+8qA8AaKIQHoeIkTV1PMkFKkRihAhChBFJEIRIkQBokiDUIQIUbXoPGtl59r2p8nHzrxrd6AN
+BtbzJ9RyKxCOe6aFMNtdzkEBewsxwo7xUjaZ6gGjR002ZXWC/qxOAEw9fGFl+ZAjbFShZW2J
+NSZ83doPzqitdRvEvrpoboOUjUlNzQcn131iP2j+deTgPi1PXT90tfVL5JSyQ6ZxDc6+UERO
+jOmdVnHz6Iondp74NH3b5Ev/ebHXnqELV7drkLPx35euD5xx8vqqz8Ivfpf0UGXlrDH6rI8j
+fn7pUvfH0hvcmdXqyCPqbk0bbVlNZJe8+M0bWcYjR8/G0GOSv3rk3F8P/Tjyu4kf7TBOWBaf
+0jpWN/Vzck921ITnx6R8WTxi1bLdF46NHPHhjEYFee8Wmvot/OD2O1efTNxhNa/ounjNmI6r
+H6v3WdrFuO8tbXPbrzxw9uqyFpbfjmrTw04MbTP9o/KoEy2uPDxg493FE2fFrxuzpNF3Pb/M
+/aLo1pEJO66U//XzdnP2isG3Lm4O+2RV67F9m41pHhY5oM1zBcsz9q2riDpV0WKvuufCxBan
+Pzh7a/MfAxrtHNGgz+6Pn9j9dptmkbv2bL/arO+RR45/ujXxzvR386IGvjSpS35R3MftDncb
+3uXlGadm5Q+lH6/cfykxaXbOj0ffTrt5M/qFUxl9D/Z+6+mJvQsNrT8+Uvy/TcoS1mz57Oni
+A+OLRnw6bW3nmPcPf/v+xFaRc4aOPXN8a7H1jYfKd21972a9s+tffuvXf35YvmP5ls/vJFxI
+mQoiU/FBVroD1ryUWK4IpLfqWP+Lp1XNB75KlxfScdGRK1WRKw2RuEM2GPjHlIX74y3b61Vt
+rFi1l7j4xbQbZUP3jp9UsTrq4q5uWzU3xue2v667q6l3S7dqlDknPUI8Esmn8+/QkUg2Yt0d
+iZSuj2ESDBgQDsaZDzqBXry9KB3QWbmNo8LuLlIEsvsjkUjHz/RKU1kApCOp5bRicYCQ4n0/
+Eol0ukuS4kgkztXjt6jjtqNxOJPnOsXvtaAfkI3gK3O5OmZH5yW9CEg5pPvXtcVoRemzP7qm
+8PekrY17D2btGypFES7hd08KJjO4rzS1HjlIpuyBInwIE9pKOAlOD8L8Pj5H4CB8kG0A4bC3
+g3PoTc1xMgbECR2f4+u90PE57gkdn4OOz0HH57iXJXR8Tu0fn+OovqWw3+Um3ziz+dNErnol
+KrnWzmbl41nnEgdyyIAPB5AE6+QNxv1kCLvX57AAUGuHDGhRM8xXwEmeTOtbTHq+8eiJiRxf
+bjIcAXw/U0r5IT5erWYQzmyaDw7Ae8pnOA3DDsCS1vAZTv6ARu9eWvDQO6el2ocXhaFmmA/s
+DtIQ9cev+h9b9q8RlYmyBumuGR6g42rCParVf5vjaur83Zsh2jZFpG23CM5xNVuJo7oW2nrh
+RwmgV2mvGoQFPHRcjTPJBn+GkEPD+tGNYFvlh8XSf4WNIkeHJdB1gmjwJ48EoCt8Yi7Tyn5R
+mBBfFFadNhMM/mj50+odDf4A0NPtEqMU1lnVikHW/XE180Ev3uDPfuBs8MfZWqc/Bn8EBdDr
+cTWkXZfiwPNxNY6dT4rOV4M/jvkDP66GW4v1bPBHviduW8e+1zawhpCF+lnU8LA8cqN+NNUe
+QqJIn0/1DQsuJJ6AMKjHyP5inRC/WFd9SOj4r9SdIaG3BXiT0tt7sY5h7v0G7iB9wMkGliro
+kMD8h4Sn42qCDQn/bWCFAiQokK2ONnBP1iJ1gkF4siYYhCdr6JiFE+YWtJ080DaZYEUbTXSt
+2MDiZi6cDSxu5iLYwErXCzawgmljLBk+fRcq/CGijbEhhuC1r65WbGCZNM10nehYfaGmvy6M
+Bvo1GpPuT+qc7u9kA2uOaP3kdTfWTwhPNrA63Y82sBqSZYYpTIM6LHnZMJy5ET6SpMK7MifC
+q28tKfR6tQwIvcp1mqteVYvWknAP1pLeLfZsLamA5yM9zsOBe2tJkp0k360iAYecmHioaR1w
+ry0kGYhF+ioi0vAosVl/hLgUNpDYr/+K+Cms+hbVDLAgkbDinL8IjrFVCp+LfxT6l8IEfzOM
+P6LwufiB0P9J9PfD+K8U/k9h7qWp+ra3ht0VpOm5u67HCNLNGPGsjwaSBFta996uGrJ+5d36
+lQZZv/I+diPrVyFCqH8QIULkDyHrV4gQ1Rwh61coD8qD8iDrVygPyoOsX6E8KA+yfoUI0YOm
+5yHrV4gQ1RSKkPUrRIgCRRGyfoUIUfXo3lq/+gsTrF/9Cv2Tkbz1qxFJQ3az4Y16DY6PHsS+
+ltQ+9fbjmbdbpSxYuCh2ZvHz60vxNp8OfGvRurd3jZ6GtT9d/7d22aZ1G9jE8HGr4v+55tjj
+Xa+NHzv6zrEON8DJrpq115e8tOfsjR9eeXLP3O0DNppenDn320sv7VwyWFWsur1LM6zZLQNx
+Yfev+q1D8nd+//BvLZmePX+Mbb5u5+9Rzx8vPHjm3L4JmdlZCyf2HFO+dRB183Ni6ru5T59c
+9cGGvG1j1/X58sOWi8b+a0Lh9PyGmpkpOXN2b9JkrVv7fzndxk+JHb+h9PUzR/HJrUp3dDkQ
+e57+JOfN1FcLz9169Je2pi//PL+x/oyvP3lV9cOCiwsKl42ruHr98Jo/D03tPbierus/Jh1r
+WBZ/4ukDcdc2VOQVfVfvncfGr1rwTMYf4WNyw566tsuctbLxlvL3r03oSo6dB26RaQtGaW+d
+TiC6lpx4eM9zT409OKRx5S/fv9n7jYEfr+pWP3put7MVh/5d2vPu5dsxxIifFu1sfuXmmUmn
+ujTd3D/pFTLuDdPEpxbtaLS69MjevZ1jkna1y0saPO5Kr0PJv64e1LPOhvSJS//KHDZvQPPl
+32cOKljY8/BXhdt+mLS/bdyBTeHzxwxovHBQ56HNwwc2Lxm/gtWtYBNWlPY5kH7nxOlNb/bf
+ffzHT1pUfbPpwNszM3aP5f+OM+fLZ86dhc345kiEYLSqixUXRYbbNVRxcc+Xxu/2Vrxj7OjG
+chX/IglZruLxxf1rq9gglc1vDZM/wlOkhEtNmMOD88CnB3/d98PXh4GFD3bq0OnR9u07dhbz
+YXw+bo9h76m55rzMbHNOgbF/L5gZk5nhfCau04ZYCszjLJYXnbKo+Cwc1IflWSaY0wrskwk+
+WW93G3OefR61rciQRYElzZJln07y6XyEGP8Kv8tObBXuo9vE8rKyp1y1nzyydWFV3HHkoCpA
+wtj/BwAA//8DAKLo0jY=</Template></GraphPadPrismFile>

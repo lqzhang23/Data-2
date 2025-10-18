@@ -1,0 +1,41 @@
+分析软件/数据库,版本号,分析软件/数据库用途,分析软件/数据库链接)
+Flash,1.2.11,pair-end双端序列拼接,"https://ccb.jhu.edu/software/FLASH/index.shtml
+"
+Qiime,1.9.1,生成各分类学水丰度表，beta多样性距离计算,"http://qiime.org/install/index.html
+"
+Uparse,7.0.1090,OTU聚类,"http://www.drive5.com/uparse/
+"
+"RDP Classifier",2.11,序列分类注释,"https://sourceforge.net/projects/rdp-classifier/
+"
+Usearch,7.0,OTU统计,"http://www.drive5.com/usearch/
+"
+Mothur,1.30.2,alpha多样性分析,"https://www.mothur.org/wiki/Download_mothur
+"
+PICRUSt,1.1.0,16S序列的KEGG、COG、Pfam功能预测,"http://picrust.github.io/picrust/
+"
+Mega,7.0,进化树分析,"https://www.megasoftware.net/
+"
+SILVA,138,rRNA数据库,"https://www.arb-silva.de/
+"
+UNITE,8.0,真菌ITS数据库,"https://unite.ut.ee/
+"
+RDP,11.5,rRNA数据库,"http://rdp.cme.msu.edu/
+"
+GreenGenes,135,rRNA数据库,"http://greengenes.secondgenome.com/
+"
+FunGene,9.6,功能基因数据库,"http://www.fungene-db.fr/
+"
+MaarjAM,081,真菌18SrRNA数据库,"https://www.maarjam.botany.ut.ee/
+"
+HPB,--,人体病原菌16SrRNA数据库,"https://www.cerl.org/resources/hpb/content
+"
+PR2,1.0,真菌18SrRNA数据库,"https://github.com/vaulot/pr2_database https://figshare.com/articles/PR2_rRNA_gene_database/3803709
+"
+Funguild,1.0,真菌功能注释数据库,"http://www.funguild.org/
+"
+Tax4fun,0.3.1,Tax4Fun功能预测,http://tax4fun.gobics.de/
+MAFFT,7.2,多序列比对,https://mafft.cbrc.jp/alignment/software/
+IQ-TREE,1.6.8,构建进化树," http://www.iqtree.org/"
+Fastp," 0.19.6",质控,https://github.com/OpenGene/fastp
+PICRUSt2,2.2.0,"KEGG orthologys (KO) 、EC、COG和MetaCyc代谢通路预测","https://github.com/picrust/picrust2/
+"
